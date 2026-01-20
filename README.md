@@ -10,40 +10,46 @@ Homepage: http://www.cloudcompare.org/
 Introduction
 ------------
 
-CloudCompare is a 3D point cloud (and triangular mesh) processing software.
-It was originally designed to perform comparison between two 3D points clouds
-(such as the ones obtained with a laser scanner) or between a point cloud and a
-triangular mesh. It relies on an octree structure that is highly optimized for
-this particular use-case. It was also meant to deal with huge point
-clouds (typically more than 10 millions points, and up to 120 millions with 2 Gb
-of memory).
+CloudCompare is a 3D point cloud (and triangular mesh) processing software. It is open source software (GPL).
 
-More on CloudCompare [here](http://en.wikipedia.org/wiki/CloudCompare)
+It was originally designed to perform comparison between two 3D points clouds (such as the ones obtained with a laser scanner) or between a point cloud and a triangular mesh. It relies on a specific octree structure that enables great performances in this particular function. It was also meant to deal with huge point clouds (typically more than 10 millions points, and up to 120 millions with 2 GB of memory).
 
-Compilation
------------
+The project also includes **ccViewer**, a lighter standalone viewer for point clouds and meshes.
 
-Supported OS: Windows, Linux, and Mac OS X
+Features
+--------
 
-Refer to the [BUILD.md file](BUILD.md) for up-to-date information.
+*   **Point Cloud & Mesh Processing**: Extensive set of tools for editing and processing 3D data.
+*   **Comparison**: Specialized algorithms for cloud-to-cloud and cloud-to-mesh distance computation.
+*   **Performance**: Optimized octree structure for handling massive datasets.
+*   **Extensibility**:
+    *   **Standard Plugins**: PCL (Point Cloud Library), Poisson Surface Reconstruction, RANSAC, Canupo, M3C2, and more.
+    *   **GL Plugins**: SSAO (Screen Space Ambient Occlusion), Eye Dome Lighting (EDL), etc.
+    *   **IO Plugins**: Support for various file formats including LAS/LAZ, E57, FBX, and others.
 
-Basically, you have to:
-- clone this repository
-- install mandatory dependencies (OpenGL,  etc.) and optional ones if you really need them
-(mainly to support particular file formats, or for some plugins)
-- launch CMake (from the trunk root)
-- enjoy!
+Download & Compilation
+----------------------
 
+Supported OS: Windows, Linux, and Mac OS X.
 
-Contributing to CloudCompare
-----------------------------
+You can download the latest official releases from the [CloudCompare website](http://www.cloudcompare.org/) or [GitHub Releases](https://github.com/cloudcompare/trunk/releases).
 
-If you want to help us improve CloudCompare or create a new plugin you can start by reading this [guide](CONTRIBUTING.md)
+For instructions on how to compile CloudCompare from source, please refer to the [BUILD.md](BUILD.md) file.
+
+Documentation
+-------------
+
+*   [Official Wiki](http://www.cloudcompare.org/doc/wiki/)
+*   [User Forum](http://www.cloudcompare.org/forum/)
+
+Contributing
+------------
+
+If you want to help us improve CloudCompare or create a new plugin you can start by reading the [Contributing Guide](CONTRIBUTING.md).
 
 Supporting the project
 ----------------------
 
-If you want to help us in another way, you can make donations via [donorbox](https://donorbox.org/support-cloudcompare)
-Thanks!
+If you want to help us in another way, you can make donations via [donorbox](https://donorbox.org/support-cloudcompare). Thanks!
 
 <a href='https://donorbox.org/support-cloudcompare' target="_blank"><img src="https://d1iczxrky3cnb2.cloudfront.net/button-medium-blue.png"></a>
